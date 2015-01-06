@@ -19,7 +19,7 @@ High level description of the feature / epic breakdown & it's overall purpose
 ----
 
     SCOPE
-<br> 
+
 - [x] BER Mobile 
     - [x] App
     - [x] Web 
