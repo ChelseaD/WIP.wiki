@@ -17,19 +17,6 @@ High level description of the feature / epic breakdown & it's overall purpose
 > **So that** . . . <br> 
 
 ----
-
-    SCOPE
-
-- [x] BER Mobile 
-    - [x] App
-    - [x] Web 
-- [ ] BER Web 
-- [x] BER Tablet 
-    - [x] App
-    - [x] Web 
-
-----
-
     HIGH LEVEL ASSUMPTIONS
 
 - [x] Pre-requisites
