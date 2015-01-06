@@ -1,15 +1,15 @@
 ### Epic Structure
 ----
-    EPIC
+    EPIC TITLE
 _\<Link to Product backlog#>_
 
 ----
-    DESCRIPTION
+    PURPOSE / DESCRIPTION
 **_Sample:_**   
 High level description of the feature / epic breakdown & it's overall purpose   
 
 ----
-    HIGH LEVEL COMPONENTS
+    HIGH LEVEL FUNCTIONAL COMPONENTS
 <br> **_Sample:_**
 
 > **As a** _BER Customer_ <br>
@@ -31,23 +31,20 @@ High level description of the feature / epic breakdown & it's overall purpose
 
 ----
 
-    BUSINESS INTENT
-**_Sample:_**
-This allows a customer to initiate transactions on accounts where more than one person is required to authorise the transaction. This is available only if the account has multiple (greater than one) signatory.
-
-----
-
     HIGH LEVEL ASSUMPTIONS
 **_Sample:_** <br>
 - [x] Pre-requisites
 - [x] Dependencies
 - [x] Assumptions
+- [x] General Rules
+- [x] Specific validation required
 
 ----
 
     ACCEPTANCE CRITERIA / MINIMUM MARKETABLE PRODUCT
 **_Sample:_** <br>
 - [x] Must have attributes
-- [x] Nice to have attributes   
+- [x] Nice to have attributes
+- [x] Decisions made to date
 
 ----
