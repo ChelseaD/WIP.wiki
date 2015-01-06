@@ -34,3 +34,11 @@ High level description of the feature / epic breakdown & it's overall purpose
 - [x] Decisions made to date
 
 ----
+    ADDITIONAL RESOURCES
+
+- [x] Link to e-Room
+- [x] Classic Demo link
+- [x] IBC Decomp references
+- [ ] etc
+
+----
