@@ -4,8 +4,12 @@
 _\<Link to Product backlog#>_
 
 ----
-    HIGH LEVEL STORY COMPONENTS
-_\<Link to Epic#>_
+    DESCRIPTION
+**_Sample:_**   
+High level description of the feature / epic breakdown & it's overall purpose   
+
+----
+    HIGH LEVEL COMPONENTS
 <br> **_Sample:_**
 
 > **As a** _BER Customer_ <br>
@@ -27,7 +31,7 @@ _\<Link to Epic#>_
 
 ----
 
-    BUSINESS NEED
+    BUSINESS INTENT
 **_Sample:_**
 This allows a customer to initiate transactions on accounts where more than one person is required to authorise the transaction. This is available only if the account has multiple (greater than one) signatory.
 
@@ -41,8 +45,9 @@ This allows a customer to initiate transactions on accounts where more than one 
 
 ----
 
-    ACCEPTANCE CRITERIA
+    ACCEPTANCE CRITERIA / MINIMUM MARKETABLE PRODUCT
+**_Sample:_** <br>
+- [x] Must have attributes
+- [x] Nice to have attributes   
 
-        Must-Have Attributes
-        Nice-To-Have Attributes
 ----
