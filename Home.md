@@ -1,6 +1,6 @@
 ### Epic Structure
 ----
-    EPIC TITLE
+    PRODUCT BACKLOG REFERENCE(S)
 Link to Product backlog#
 
 ----
@@ -37,6 +37,10 @@ High level description of the feature / epic breakdown & it's overall purpose
 *Nice to have attributes*
 - [ ] Optional attribute 1
 - [ ] Optional attribute 2  
+
+----
+    HIGH LEVEL UI DESIGN
+
 
 ----
     ADDITIONAL RESOURCES
