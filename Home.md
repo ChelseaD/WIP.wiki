@@ -12,9 +12,9 @@ High level description of the feature / epic breakdown & it's overall purpose
     HIGH LEVEL FUNCTIONAL COMPONENTS
 
 
-> **As a** . . . <br>
-> **I want to** . . . <br>
-> **So that** . . . <br> 
+> **I want to** . . .   
+> **I want to** . . .   
+> **I want to** . . .      
 
 ----
     HIGH LEVEL ASSUMPTIONS
