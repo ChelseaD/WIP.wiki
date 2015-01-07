@@ -29,9 +29,14 @@ High level description of the feature / epic breakdown & it's overall purpose
 
     ACCEPTANCE CRITERIA / MINIMUM MARKETABLE PRODUCT
 
-- [x] Must have attributes
-- [x] Nice to have attributes
+**Must have attributes**
+- [x] Attribute 1
+- [x] Attribute 2
 - [x] Decisions made to date
+
+*Nice to have attributes*
+- [ ] Optional attribute 1
+- [ ] Optional attribute 2  
 
 ----
     ADDITIONAL RESOURCES
