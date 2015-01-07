@@ -1,7 +1,7 @@
 ### Epic Structure
 ----
     EPIC TITLE
-_\<Link to Product backlog#>_
+Link to Product backlog#
 
 ----
     PURPOSE / DESCRIPTION
