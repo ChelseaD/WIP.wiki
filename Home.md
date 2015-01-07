@@ -23,7 +23,7 @@ High level description of the feature / epic breakdown & it's overall purpose
 - [x] Dependencies
 - [x] Assumptions
 - [x] General Rules
-- [x] Specific validation required
+- [x] Specific validation
 
 ----
 
