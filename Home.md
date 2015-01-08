@@ -17,7 +17,7 @@ High level description of the feature / epic breakdown & it's overall purpose
 > **I want to** . . .      
 
 ----
-    HIGH LEVEL ASSUMPTIONS
+    HIGH LEVEL ASSUMPTIONS / CONSIDERATIONS
 
 - [x] Pre-requisites
 - [x] Dependencies
