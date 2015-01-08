@@ -46,9 +46,9 @@ Insert images here
 ----
     ADDITIONAL RESOURCES
 
-- [x] Link to e-Room
-- [x] Classic Demo link
-- [x] IBC Decomp references
+- [ ] [Link to function in Classic Demo] (insert link here)
+- [ ] [Link to function in Classic Help files] (insert link here)
+- [ ] [Link to IBC Decomposition reference] (insert link here)
 - [ ] etc
 
 ----
